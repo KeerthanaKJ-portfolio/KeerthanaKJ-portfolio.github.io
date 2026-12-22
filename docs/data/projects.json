@@ -191,6 +191,15 @@
   {
     "id": "motion-4",
     "category": "motion",
+    "title": "Ram Navami Event Promo",
+    "description": "30-second 2D promo video for the Ram Navami event hosted by Hindu YUVA at ASU.",
+    "process": "As a Marketing and PR member of the Hindu YUVA club at ASU, I was tasked with creating a 30-second promo video for the Ram Navami event. The assets were downloaded from Pixabay and the video was created in Adobe After Effects, featuring a combination of 2D illustrations, animations, and visual effects. The goal of the promo video was to generate excitement and interest in the event, while also providing viewers with information about the event's date, time, and location.\n\nSoftware used: Adobe After Effects",
+    "thumbnail": "media/motion_RN/thumbnail.png",
+    "video": "https://youtube.com/shorts/roVlSsp8KrQ"
+  },
+  {
+    "id": "motion-5",
+    "category": "motion",
     "title": "Do not go gentle | Kinetic Typography",
     "description": "Kinetic Typography video about Dylan Thomas' poem 'Do not go gentle into that good night'.",
     "process": "This project explores Kinetic Typography for Michael Caine's rendition of the poem Do Not Go Gentle by Dylan Thomas from the movie, Interstellar.\n\nSoftware used: Adobe After Effects",
@@ -202,7 +211,7 @@
     ]
   },
   {
-    "id": "motion-5",
+    "id": "motion-6",
     "category": "motion",
     "title": "The Penny Thief",
     "description": "2D Narrative Short Film about a Penny Thief and the Wallet Police.",
@@ -221,7 +230,7 @@
     ]
   },
   {
-    "id": "motion-6",
+    "id": "motion-7",
     "category": "motion",
     "title": "Libby Ad",
     "description": "2D Ad about Libby, an online library app that allows users to borrow eBooks and audiobooks for free.",
@@ -240,11 +249,11 @@
     ]
   },
   {
-    "id": "motion-7",
+    "id": "motion-8",
     "category": "motion",
     "title": "Ocean's Depths",
     "description": "2D explainer video about the ocean's depths and the creatures that inhabit it.",
-    "process": "This animated infographic explores the fascinating depths of the ocean, which covers 71% of Earth’s surface and holds 96.5% of its water. The ocean is divided into five zones: the Sunlight Zone, home to creatures like dolphins and sharks; the Twilight Zone, where bioluminescent organisms live; the Midnight Zone, a pitch-black, freezing environment; the Abyssal Zone, featuring ocean plains and volcanic sea mounts; and the Hadal Zone, found in deep trenches with extreme pressure and darkness. Despite the ocean’s vastness, humans have explored only 5% of it, leaving much of its mysteries still to be discovered. The ocean remains one of the most intriguing and unexplored frontiers on our planet.\n\nSoftware used: Adobe Illustrator and Adobe After Effects",
+    "process": "This animated infographic explores the fascinating depths of the ocean, which covers 71% of Earth’s surface and holds 96.5% of its water. The ocean is divided into five zones: the Sunlight Zone, home to creatures like dolphins and sharks; the Twilight Zone, where bioluminescent organisms live; the Midnight Zone, a pitch-black, freezing environment; the Abyssal Zone, featuring ocean plains and volcanic sea mounts; and the Hadal Zone, found in deep trenches with extreme pressure and darkness. Despite the ocean's vastness, humans have explored only 5% of it, leaving much of its mysteries still to be discovered. The ocean remains one of the most intriguing and unexplored frontiers on our planet.\n\nSoftware used: Adobe Illustrator and Adobe After Effects",
     "thumbnail": "media/motion_OD/thumbnail.png",
     "video": "https://youtu.be/JiBC_KgqswU",
     "content": [
@@ -259,7 +268,7 @@
     ]
   },
   {
-    "id": "motion-8",
+    "id": "motion-9",
     "category": "motion",
     "title": "Ghost's Special Day",
     "description": "Whimsical 2D short film about a ghost who invites his friends to a party at his house.",
