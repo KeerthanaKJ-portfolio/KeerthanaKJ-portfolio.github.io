@@ -1,0 +1,586 @@
+/* =========================================================
+   KKJ Portfolio - styles.css
+   Palette
+   forest green      #28361D   header / footer / headings
+   dark orange  #BF7335   buttons
+   light orange    #E4B079   unselected buttons & secondary background
+   page bg   #fcf7f7
+   ========================================================= */
+
+/* ---------- BASE ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    color: #1a1a1a;
+    background-color: #fcf7f7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+button,
+select {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+h2, h3, h4 {
+    margin-top: 0;
+}
+
+h2 {
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #28361D;
+    color: white;
+    padding: 1rem 2rem;
+    border-bottom: 5px solid #BF7335;
+}
+
+header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    max-width: 12em;       /* wraps the name onto two lines, like the mockup */
+    text-wrap: balance;
+    margin: 0;
+    color: #fff;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+}
+
+.logo {
+    display: block;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 1rem 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    display: block;
+    padding-bottom: 0.4rem;
+    border-bottom: 4px solid transparent;   /* the orange underline, hidden until needed */
+    color: white;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.menu a[aria-current="page"] {
+    border-bottom-color: #BF7335;
+}
+
+/* ---------- PROJECT GRIDS ---------- */
+.work,
+.project-page,
+.demoReels,
+.about_contact {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.work h2 {
+    color: #28361D;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.project-grid.two-columns {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.project-card {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    color: #1a1a1a;
+    text-decoration: none;
+}
+
+.project-card img,
+.project-card .placeholder {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholder {
+    background-color: #d9d9d9;
+}
+
+.card-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0.5rem 0.75rem;
+    background: rgba(252, 247, 247, 0.85);
+}
+
+.card-text h3,
+.card-text p {
+    margin: 0;
+}
+
+.card-text p {
+    font-size: 0.8rem;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+    outline: 4px solid #BF7335;
+}
+
+/* ---------- DEMO REELS ---------- */
+.demoReels {
+    text-align: center;
+}
+
+.demoReels p {
+    max-width: 40rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.demoReels .welcome {
+    margin-top: 1rem;
+    margin-bottom: 4rem;
+    font-family: 'Georgia', serif;
+    font-size: 2rem;
+    color: #BF7335;
+}
+
+.demoReels h2,
+.about_contact h2 {
+    color: #28361D;
+}
+
+.reel-button {
+    background-color: #E4B079;
+    color: #28361D;
+    border: none;
+    padding: 0.75rem 2rem;
+    margin: 0 0.25rem 1rem;
+}
+
+.reel-button:hover,
+.reel-button[aria-pressed="true"] {
+    background-color: #BF7335;
+    color: white;
+}
+
+.video-container .placeholder {
+    aspect-ratio: 16 / 9;
+}
+
+.demoReels video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: black;
+}
+
+/* ---------- ABOUT & CONTACT ---------- */
+.about_contact {
+    max-width: 850px;
+}
+
+/* Two columns: all the text on the left, the photo in its own column on the right */
+.about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(180px, 30%, 260px);
+    grid-template-rows: repeat(19, auto) 1fr;   /* spare rows absorb the photo's height */
+    column-gap: 2.5rem;
+    align-items: start;
+}
+
+.about > * {
+    grid-column: 1;                      /* heading and paragraphs stay in the left column */
+}
+
+.about > p {
+    margin-top: 0;                       /* grid items don't merge margins, so avoid doubled gaps */
+}
+
+.profile-image {
+    grid-column: 2;
+    grid-row: 1 / -1;                    /* photo sits beside all of the text */
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 4px solid #E4B079;           /* light orange, inner ring */
+}
+
+/* Full-width contact band: the background spans the whole window,
+   the text inside stays aligned with the About section above. */
+main.has-band {
+    display: flex;
+    flex-direction: column;
+}
+
+main.has-band > section {
+    width: 100%;
+}
+
+.contact-band {
+    flex: 1;                              /* grows to meet the footer on tall windows */
+    background-color: #E4B079;
+    border-top: 4px solid #BF7335;
+}
+
+.contact-band .about_contact a:hover,
+.contact-band .about_contact a:focus-visible {
+    color: #6B3A0F;                       /* darker than #BF7335 so it stays readable on orange */
+}
+
+.about_contact h3 {
+    color: #28361D;
+}
+
+.about_contact p {
+    line-height: 1.7;
+}
+
+.about_contact a {
+    color: #28361D;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+
+.about_contact a:hover,
+.about_contact a:focus-visible {
+    color: #BF7335;
+}
+
+/* ---------- PROJECT PAGE ---------- */
+.project-page {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.project-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 1.5rem;
+}
+
+.project-button {
+    background-color: #E4B079;
+    color: #28361D;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    margin: 0.5rem;
+}
+
+.project-button:hover {
+    background-color: #BF7335;
+    color: white;
+}
+
+/* ---------- PROJECT CONTENT (process section) ---------- */
+.project-page p {
+    white-space: pre-line;   /* keeps the blank lines you type in the JSON */
+}
+
+.project-page a {
+    color: #28361D;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;   /* long addresses wrap on phones */
+}
+
+.project-page a:hover,
+.project-page a:focus-visible {
+    color: #BF7335;
+}
+
+.project-page h3,
+.section-heading {
+    color: #28361D;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.section-heading {
+    margin: 2.5rem 0 1rem;
+    padding-top: 1rem;
+    border-top: 3px solid #BF7335;
+}
+
+.project-hero {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 1.5rem;
+}
+
+.media-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    background-color: black;
+}
+
+.project-page > .media-video {
+    margin-bottom: 1.5rem;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(var(--columns, 3), 1fr);
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.gallery img,
+.gallery .placeholder {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.gallery .placeholder {
+    aspect-ratio: 4 / 3;
+}
+
+.gallery img.zoomable {
+    cursor: zoom-in;
+    transition: opacity 0.15s;
+}
+
+.gallery img.zoomable:hover,
+.gallery img.zoomable:focus-visible {
+    opacity: 0.85;
+    outline: 3px solid #BF7335;
+}
+
+/* ---------- IMAGE VIEWER ---------- */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(20, 27, 14, 0.97);
+}
+
+.lightbox.open {
+    display: flex;
+}
+
+.lightbox-image {
+    max-width: min(90vw, 1400px);
+    max-height: 86vh;
+    object-fit: contain;
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(228, 176, 121, 0.2);
+    color: #fff;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover,
+.lightbox-close:focus-visible,
+.lightbox-prev:focus-visible,
+.lightbox-next:focus-visible {
+    background-color: #BF7335;
+}
+
+.lightbox-close {
+    top: 1rem;
+    right: 1rem;
+}
+
+.lightbox-prev,
+.lightbox-next {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.lightbox-prev {
+    left: 1rem;
+}
+
+.lightbox-next {
+    right: 1rem;
+}
+
+.lightbox-count {
+    position: absolute;
+    bottom: 1rem;
+    left: 0;
+    right: 0;
+    margin: 0;
+    text-align: center;
+    color: #E4B079;
+    font-size: 0.9rem;
+}
+
+/* ---------- COLLAPSIBLE SECTIONS ---------- */
+.section {
+    margin-top: 2.5rem;
+    border-top: 3px solid #BF7335;
+}
+
+.section + .section {
+    margin-top: 0;
+}
+
+.section:last-of-type {
+    border-bottom: 3px solid #BF7335;
+    margin-bottom: 2rem;
+}
+
+.section summary {
+    position: relative;
+    padding: 1rem 3rem;
+    color: #28361D;
+    font-size: 1.17em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    text-align: center;
+    list-style: none;
+    cursor: pointer;
+}
+
+.section summary::-webkit-details-marker {
+    display: none;
+}
+
+.section summary::after {
+    content: "+";
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    line-height: 1;
+    color: #BF7335;
+}
+
+.section[open] > summary::after {
+    content: "\2212";   /* minus sign */
+}
+
+.section summary:hover,
+.section summary:focus-visible {
+    color: #BF7335;
+    outline: none;
+}
+
+.section-body {
+    padding-bottom: 1rem;
+}
+
+/* ---------- SMALL SCREENS ---------- */
+@media (max-width: 800px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        display: block;                  /* stack: photo on top, text below */
+    }
+
+    .profile-image {
+        display: block;
+        width: 220px;
+        max-width: 100%;
+        margin: 0 auto 1rem;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .project-grid,
+    .project-grid.two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        gap: 1rem;
+    }
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: #28361D;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+}
+
+footer a {
+    color: #E4B079;
+}

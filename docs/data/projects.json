@@ -1,0 +1,384 @@
+[
+  {
+    "id": "3d-1",
+    "category": "3d",
+    "title": "Tower Defense Intro Cinematic",
+    "description": "Intro Cinematic for the Tower Defense portion of the Future Fab Heroes project.",
+    "process": "Tower Defense is the most gamified portion of the Future Fab Heroes project, which is an educational game about semiconductor manufacturing processes. I was tasked with creating a cinematic that would introduce players to the Tower Defense portion of the game. The cinematic was recorded in Unity and put together in After Effects, and it features a combination of 3D models, animations, and visual effects. The goal of the cinematic was to set the tone for the game and to provide players with a sense of excitement and anticipation for the challenges that lie ahead.\n\nSoftware used: Unity and Adobe After Effects",
+    "thumbnail": "media/3d_TDIntro/thumbnail.png",
+    "video": "https://youtu.be/BdMaemFGNL0"
+  },
+  {
+    "id": "3d-2",
+    "category": "3d",
+    "title": "Xenobeasts Alien Rock Monsters",
+    "description": "3 variations of 3D Alien Rock Monsters, called Xenobeasts, who are the antagonists in the Tower Defense portion.",
+    "process": "The above video shows a demo of Tower Defense, with waves of the regular alien monsters.\n\nDuring my time as a Assistant Technical Artist student worker for SWAP Hub at ASU, I was tasked with sketching, modeling, UV mapping, texturing, rigging, and animating 3 Xenobeasts, which are fictional Silicon alien rock monsters. I used Blender to create, rig, and weight paint, and animate the models, and used Substance Painter to texture them. The Xenobeasts were created for the Future Fab Heroes project, which is an educational game about semiconductor manufacturing processes, set on a future R&D fab on the planet Mars. The Xenobeasts are the antagonists of the game, and they are designed to be both menacing and visually interesting. The models were created with a focus on low-poly optimization, while still maintaining a high level of detail and visual appeal.\n\nSoftware used: Blender and Substance Painter",
+    "thumbnail": "media/3d_A/thumbnail.png",
+    "video": "https://youtu.be/W4P7OM_3xmU",
+    "content": [
+      { "type": "section", "title": "Regular Alien Model", "open": true, "content": [
+        { "type": "text", "text": "These regular Xenobeasts are the most common enemies in the Tower Defense portion of the game. There are two versions: one at a normal speed and one at a faster speed. The design for this alien was inspired by an ant.\n\nThe pictures below show the ideas that we had for this alien design, of which the last sketch was used." },
+        { "type": "gallery", "columns": 2, "items": ["media/3d_A/regularAlien_idea1_front.jpg", "media/3d_A/regularAlien_idea1_34.png", "media/3d_A/regularAlien_idea2.jpg", "media/3d_A/regularAlien_idea3.jpg"] },
+        { "type": "text", "text": "\nBelow are the regular Xenobeasts' model from front, side, and top views. The model is low-poly, built with only 2.1K triangles." },
+        { "type": "gallery", "columns": 2, "items": ["media/3d_A/regularAlien_front.png", "media/3d_A/regularAlien_front_color.png", "media/3d_A/regularAlien_side.png", "media/3d_A/regularAlien_side_color.png", "media/3d_A/regularAlien_top.png", "media/3d_A/regularAlien_top_color.png"] },
+        { "type": "gallery", "columns": 1, "items": ["media/3d_A/regularAlien_rig.png"] }
+      ] },
+
+      { "type": "section", "title": "Slow Alien Model", "content": [
+        { "type": "text", "text": "These slow Xenobeasts are the least common enemies in the Tower Defense portion of the game, as they are massive compared to the regular Xenobeasts. The design for this alien was inspired by a dung beetle." },
+        { "type": "gallery", "columns": 1, "items": ["media/3d_A/slowAlien_sketch.jpg"] },
+        { "type": "text", "text": "\nBelow are the slow Xenobeasts' model from front, side, and top views. The model is low-poly, built with only 2.5K triangles." },
+        { "type": "gallery", "columns": 2, "items": ["media/3d_A/slowAlien_front.png", "media/3d_A/slowAlien_front_color.png", "media/3d_A/slowAlien_side.png", "media/3d_A/slowAlien_side_color.png", "media/3d_A/slowAlien_top.png", "media/3d_A/slowAlien_top_color.png"] },
+        { "type": "gallery", "columns": 1, "items": ["media/3d_A/slowAlien_rig.png"] }
+      ] },
+
+      { "type": "section", "title": "Flying Alien Model", "content": [
+        { "type": "text", "text": "These flying Xenobeasts are the most unique enemies in the Tower Defense portion of the game, as they do not try to get to the Silicone in the truck. They target the cannons only. They appear in swarms, and if they land on a cannon, it will malfunction, forcing the player to repair it. The design for this alien was inspired by moths." },
+        { "type": "gallery", "columns": 1, "items": ["media/3d_A/flyingAlien_sketch.jpg"] },
+        { "type": "text", "text": "\nBelow are the flying Xenobeasts' model from front, side, and top views. The model is low-poly, built with only 1.25K triangles." },
+        { "type": "gallery", "columns": 2, "items": ["media/3d_A/flyingAlien_front.png", "media/3d_A/flyingAlien_front_color.png", "media/3d_A/flyingAlien_side.png", "media/3d_A/flyingAlien_side_color.png", "media/3d_A/flyingAlien_top.png", "media/3d_A/flyingAlien_top_color.png"] },
+        { "type": "gallery", "columns": 1, "items": ["media/3d_A/flyingAlien_rig.png"] }
+      ] }
+    ]
+  },
+  {
+    "id": "3d-3",
+    "category": "3d",
+    "title": "Chip-E Animations, Future Fab Heroes' Mascot",
+    "description": "Chip-E is Future Fab Heroes' mascot and companion robot, designed to assist players in their semiconductor manufacturing learning journey.",
+    "process": "Chip-E is the mascot and companion robot for the Future Fab Heroes project, an educational game about semiconductor manufacturing processes. I was tasked with creating expressive animations for Chip-E, focusing on conveying personality and emotion.The video above shows the animations implemented in the Main Menu page.\n\nSoftware used: Blender",
+    "thumbnail": "media/3d_Chipe/thumbnail.png",
+    "video": "https://youtu.be/IplUcdKWwKw"
+  },
+  {
+    "id": "3d-4",
+    "category": "3d",
+    "title": "Calm Nature Walk",
+    "description": "3D guided meditation experience created using models of real Arizona landscapes.",
+    "process": "In this collaborative project, my partner and I were trying to answer this question: How can we use 3D scans to create a digital experience that helps the audience feel more present and grounded? We decided to create a 3D guided meditation-like digital experience in a natural environment using 3D scans of AZ plants with added environmental elements, visual and sonic cues. My partner captured local Arizona plants and landscapes using photogrammetry, and I placed them in the scene in Blender. Rather than a static scene, I animated a camera to walk through the environment in a loop, going slowly that each movement highlights the beauty of the AZ landscapes.\n\nSoftware used: Blender and Adobe After Effects",
+    "thumbnail": "media/3d_CNW/thumbnail.png",
+    "video": "https://youtu.be/eU9GfudvPt4",
+    "content": [
+      { "type": "heading", "text": "Rough Animation" },
+      { "type": "text", "text": "This is the first pass for the Calm Nature Walk immersive experience, which is quite jumpy. This is happening because the animation of the camera loop is only 3 seconds long, but I was lengthening it to 1 minute and 30 seconds. Thus, the camera movements looks snappy. To fix this, I changed the frame rate of the camera path from 100 (which produced the 3 second render) to 1440 (which produces a 1 minute render). Doing this allowed the camera to go around the path exactly once and cover the entire scene. \n\nTo add further life, I added birds downloaded from Sketchfab to liven the scene. I exported these scenes as a PNG sequence and imported them into After Effects. I added fade-in and fade-out to the beginning and end of the video to make it look smooth.My partner dabbled in sound design and created the sound experience for this project. The final result is shown above." },
+      { "type": "gallery", "columns": 2, "items": ["https://youtu.be/UGC9qjR45uc", "https://youtu.be/lgFfh9qSmqg"] }
+    ]
+  },
+  {
+    "id": "3d-5",
+    "category": "3d",
+    "title": "Mimi",
+    "description": "A 3D virtual concert experience built in Unreal Engine using mocap animation, featuring a Taiwanese song about hope.",
+    "process": "In this team project, we integrated motion capture, MetaHuman characters, and Unreal Engine environments to produce a virtual concert animation. My role was to test motion capture retargeting workflows in Blender and Maya, experimenting with pipeline and troubleshooting. However, that did not work out due to technical constraints. Thus, we then switched to Metahuman to create the character and retarget the animations.\n\nSoftware used: Unreal Engine, Blender, and Maya",
+    "thumbnail": "media/3d_M/thumbnail.png",
+    "video": "https://youtu.be/z3UB1jALUNo",
+    "content": [
+      { "type": "heading", "text": "Main Character" },
+      { "type": "text", "text": "The first two models were downloaded from Sketchfab and Maya assets but were not chosen because the face did not have the appropriate shape keys to transfer face mocap data. The photos below show the model created in MetaHuman, which is what was ultimately used." },
+      { "type": "gallery", "columns": 2, "items": ["media/3d_M/blender.png", "media/3d_M/maya.png", "media/3d_M/metahuman.png", "media/3d_M/metahuman2.png"] },
+
+      { "type": "heading", "text": "Environment" },
+      { "type": "text", "text": "These two environments were created in Unreal Engine and serve as the backdrop for the virtual concert." },
+      { "type": "gallery", "columns": 2, "items": ["media/3d_M/env1.png", "media/3d_M/env2.png"] }
+    ]
+  },
+  {
+    "id": "3d-6",
+    "category": "3d",
+    "title": "A Joyful Surprise",
+    "description": "3D short film that uses mocap animation to tell the story of a sad girl who finds a joyful surprise during her walk, lifting her spirits.",
+    "process": "In this team project, we used motion capture animation to bring the story of a sad girl to life. My role was to integrate the mocap data into the 3D scene and ensure the character's movements were fluid and natural. We also worked on the visual effects and lighting to enhance the emotional impact of the story.\n\nSoftware used: Blender and CapCut",
+    "thumbnail": "media/3d_JS/thumbnail.png",
+    "video": "https://youtu.be/YdeBJ3q2K2U",
+    "content": [
+      { "type": "heading", "text": "Assets" },
+      { "type": "text", "text": "The below models were all found online: the character from Mixamo, flower crown from Sketchfab, and the background elements from TurboSquid." },
+      { "type": "gallery", "columns": 2, "items": ["media/3d_JS/mc.png", "media/3d_JS/flowerCrown.png", "media/3d_JS/env.png"] },
+
+      { "type": "heading", "text": "Background Processes" },
+      { "type": "text", "text": "The below images show the background processes of the 3D short film." },
+      { "type": "gallery", "columns": 2, "items": ["media/3d_JS/blender.png", "media/3d_JS/editing.png"] }
+    ]
+  },
+  {
+    "id": "3d-7",
+    "category": "3d",
+    "title": "Blender Simulations",
+    "description": "3 simulations created in Blender, including a fluid simulation, a cloth simulation, and particle simulation.",
+    "process": "The simulations shown below were created in Blender and textured in Abobe Substance Painter.\n\nSoftware used: Blender and Substance Painter",
+    "thumbnail": "media/3d_BSims/ghost.png",
+    "video": "",
+    "content": [
+      { "type": "section", "title": "Ghost - Cloth Simulation", "open": true, "content": [
+        { "type": "gallery", "columns": 1, "items": ["media/3d_BSims/ghost.png"] },
+        { "type": "text", "text": "The first simulation we completed was a cloth simulation in Blender. Many of my classmates chose to do a cloth drop to demonstrate the physics engine, but I wanted to add a story element to it. Thus, my cloth simulation is a ghost that dances away." },
+        { "type": "gallery", "columns": 1, "items": ["https://youtu.be/5MjJhp7_-Ts"] }
+      ] },
+
+      { "type": "section", "title": "Tea Time - Fluid Simulation", "open": true, "content": [
+        { "type": "gallery", "columns": 1, "items": ["media/3d_BSims/tea.png"] },
+        { "type": "text", "text": "The next simulation we completed was a fluid simulation in Blender. I decided to make my fluid a tea and created a charming little tea scene." },
+        { "type": "gallery", "columns": 1, "items": ["https://youtu.be/8qKQQrlFlnw"] }
+      ] },
+
+      { "type": "section", "title": "Origami Boat - Particle Simulation", "open": true, "content": [
+        { "type": "gallery", "columns": 1, "items": ["media/3d_BSims/water.png"] },
+        { "type": "text", "text": "The last simulation we completed was a particle simulation in Blender. This cute Rainy Day 3D project is enhanced with dynamic paint to simulate a puddle and a paper boat gliding through the scene." },
+        { "type": "gallery", "columns": 1, "items": ["https://youtu.be/o2mlZ71nYfg"] }
+      ] }
+    ]
+  },
+  {
+    "id": "motion-1",
+    "category": "motion",
+    "title": "Autumn's Embrace",
+    "description": "2D Narrative short film about understanding the meaning of life via sentient autumn leaves.",
+    "process": "Inspired by the band Sleeping At Last's instrumental music Total Lunar Eclipse, Autumn's Embrace tells a heartfelt animated short story about two leaves, Leaf A and Leaf B, who fall from a bare autumn tree. While Leaf A embraces life's beauty and the hope of renewal, Leaf B is cynical and lost in despair. As the wind carries them away, Leaf A shows Leaf B the hidden wonders of the world: the memories carved into a park bench, flowers dancing in the breeze, and a cat enjoying the sun. Slowly, Leaf B's heart opens, and he begins to see life's quiet magic. In the end, the leaves fade, leaving behind the lasting reminder that life is a beautiful, eternal cycle.\n\nSoftware used: Adobe Photoshop and Adobe After Effects",
+    "thumbnail": "media/motion_AE/twoLeaves.png",
+    "video": "https://youtu.be/OOw6oeVdjog",
+    "content": [
+      { "type": "heading", "text": "Storyboards" },
+      { "type": "text", "text": "The pictures below show the storyboard for Autumn's Embrace. However, what was planned for the middle scene was not executed exactly as envisioned. I decided to change the scenes that the leaves visit to better reflect the narrative, from picnic and a meadow to a park and a tree. With these changes, the story became more cohesive and emotionally resonant, emphasizing the message about finding joy and meaning in little moments of life." },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_AE/storyboard_narrative_1.jpg", "media/motion_AE/storyboard_narrative_2.jpg", "media/motion_AE/storyboard_narrative_3.jpg"] },
+
+      { "type": "heading", "text": "Assets" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_AE/titleScreen.png", "media/motion_AE/twoLeaves.png", "media/motion_AE/leavesOnBranch.png", "media/motion_AE/parkBench.png", "media/motion_AE/cat.png", "media/motion_AE/tree.png", "media/motion_AE/fin.png"] },
+
+      { "type": "heading", "text": "Animatic" },
+      { "type": "gallery", "columns": 1, "items": ["https://youtu.be/P7MDiUpeBdQ"] }
+    ]
+  },
+  {
+    "id": "motion-2",
+    "category": "motion",
+    "title": "Home Tails",
+    "description": "2D Ad about a mobile game where a cat finds its way home through a series of puzzles.",
+    "process": "Home Tails is a mobile game that tells the heartwarming story of a cat named Honey who is lost and in need of help to find her way back home. Players embark on a journey through diverse terrains, guiding Honey through various challenges and obstacles. Along the way, Honey must solve engaging puzzles, like spot the difference, to overcome each hurdle and move closer to her goal. With every step, the bond between Honey and the player grows, creating an uplifting and interactive adventure toward finding her way home.\n\nSoftware used: Adobe Photoshop and Adobe After Effects",
+    "thumbnail": "media/motion_HT/thumbnail.png",
+    "video": "https://youtu.be/mTwboIkg2NE",
+    "content": [
+      { "type": "heading", "text": "Storyboard" },
+      { "type": "gallery", "columns": 1, "items": ["media/motion_HT/storyboard.png"] },
+
+      { "type": "heading", "text": "Assets" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_HT/titleScreen.png", "media/motion_HT/honey.png", "media/motion_HT/autumnTerrain.png", "media/motion_HT/honeyPaw.png", "media/motion_HT/matchingGame.png", "media/motion_HT/winterTerrain.png"] },
+
+      { "type": "heading", "text": "Animation Progress" },
+      { "type": "gallery", "columns": 2, "items": ["https://youtu.be/pmyZxQObxsY", "https://youtu.be/bQfsRp_JjMI"] }
+    ]
+  },
+  {
+    "id": "motion-3",
+    "category": "motion",
+    "title": "The Science of Tides",
+    "description": "2D explainer video about the science of tides.",
+    "process": "Through a narrator called Maris, this 2D explainer video delves into the fascinating world of tides, showcasing how the gravitational pull of the moon and sun creates these rhythmic movements in our oceans. From the predictable rise and fall of tide levels to the dramatic effects of spring and neap tides, viewers will gain a deeper understanding of this natural phenomenon.\n\nSoftware used: Adobe Illustrator and Adobe After Effects",
+    "thumbnail": "media/motion_SoT/thumbnail.png",
+    "video": "https://youtu.be/BMkE-BtDEE4",
+    "content": [
+      { "type": "heading", "text": "Storyboards" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_SoT/1.jpg", "media/motion_SoT/2.jpg", "media/motion_SoT/3.jpg", "media/motion_SoT/4.jpg", "media/motion_SoT/5.jpg", "media/motion_SoT/6.jpg", "media/motion_SoT/7.jpg", "media/motion_SoT/8.jpg"] },
+
+      { "type": "heading", "text": "Narrator" },
+      { "type": "text", "text": "Below is the sketch of the narrator for this explainer video, Maris, who was sketched in Adobe Photoshop and created in Adobe Illustrator." },
+      { "type": "gallery", "columns": 1, "items": ["media/motion_SoT/maris.jpg"] },
+
+      { "type": "heading", "text": "Animatic" },
+      { "type": "gallery", "columns": 1, "items": ["https://youtu.be/6Ud4aG7x3LQ"] }
+    ]
+  },
+  {
+    "id": "motion-4",
+    "category": "motion",
+    "title": "Do not go gentle | Kinetic Typography",
+    "description": "Kinetic Typography video about Dylan Thomas' poem 'Do not go gentle into that good night'.",
+    "process": "This project explores Kinetic Typography for Michael Caine's rendition of the poem Do Not Go Gentle by Dylan Thomas from the movie, Interstellar.\n\nSoftware used: Adobe After Effects",
+    "thumbnail": "media/motion_DNGG/thumbnail.png",
+    "video": "https://youtu.be/8CSlPtrjqFM",
+    "content": [
+      { "type": "heading", "text": "Storyboard" },
+      { "type": "gallery", "columns": 1, "items": ["media/motion_DNGG/doNotGoGentle_Storyboard.jpg"] }
+    ]
+  },
+  {
+    "id": "motion-5",
+    "category": "motion",
+    "title": "The Penny Thief",
+    "description": "2D Narrative Short Film about a Penny Thief and the Wallet Police.",
+    "process": "The Penny Thief is a delightful short story that draws inspiration from classic cartoon openings, particularly The Pink Panther and Tom & Jerry. With a whimsical art style reminiscent of Saul Bass and a quirky soundtrack, the Penny Thief and Wallet Police embark on countless sneaky adventures, inviting everyone to join in the fun and enjoy some silly, lighthearted moments with family. ​​​​​​​\n\nSoftware used: Adobe Illustrator and Adobe After Effects",
+    "thumbnail": "media/motion_PT/thumbnail.png",
+    "video": "https://youtu.be/3MurpCeO9lk",
+    "content": [
+      { "type": "heading", "text": "Storyboards" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_PT/pennyThief_pg1.jpg", "media/motion_PT/pennyThief_pg2.jpg", "media/motion_PT/pennyThief_pg3.jpg", "media/motion_PT/pennyThief_pg4.jpg", "media/motion_PT/pennyThief_pg5.jpg"] },
+
+      { "type": "heading", "text": "Sketches & Assets" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_PT/billyWallet.jpg", "media/motion_PT/firstSketches.jpg", "media/motion_PT/pennyThief.jpg", "media/motion_PT/scene1.png", "media/motion_PT/scene2.png", "media/motion_PT/thief.png"] },
+
+      { "type": "heading", "text": "Animatic" },
+      { "type": "gallery", "columns": 1, "items": ["https://youtu.be/rp5-nalzI-Y"] }
+    ]
+  },
+  {
+    "id": "motion-6",
+    "category": "motion",
+    "title": "Libby Ad",
+    "description": "2D Ad about Libby, an online library app that allows users to borrow eBooks and audiobooks for free.",
+    "process": "This charming 2D ad highlights one of the best and free platform that houses ebooks and audiobooks for people around the world, Libby. Libby is connected to the public libraries, so an account is required to use this service. However, this account is also free to create, allowing people to borrow e-books and audiobooks from libraries for their enjoyment. As a Libby user myself, it was a joy to promote this service.\n\nSoftware used: Adobe Photoshop and Adobe After Effects",
+    "thumbnail": "media/motion_L/LibbyCard.png",
+    "video": "https://youtu.be/u4XmRKM_d60",
+    "content": [
+      { "type": "heading", "text": "Storyboards" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_L/libby_storyboard_1.jpg", "media/motion_L/libby_storyboard_2.jpg", "media/motion_L/libby_storyboard_3.jpg"] },
+
+      { "type": "heading", "text": "Assets" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_L/castle.png", "media/motion_L/knight.png", "media/motion_L/dragon.png", "media/motion_L/bloodyKnife.png", "media/motion_L/romance.png", "media/motion_L/couple.png", "media/motion_L/scifi.png", "media/motion_L/fourGenres.png"] },
+
+      { "type": "heading", "text": "Animatic" },
+      { "type": "gallery", "columns": 1, "items": ["https://youtu.be/YlPMCdXENSM"] }
+    ]
+  },
+  {
+    "id": "motion-7",
+    "category": "motion",
+    "title": "Ocean's Depths",
+    "description": "2D explainer video about the ocean's depths and the creatures that inhabit it.",
+    "process": "This animated infographic explores the fascinating depths of the ocean, which covers 71% of Earth’s surface and holds 96.5% of its water. The ocean is divided into five zones: the Sunlight Zone, home to creatures like dolphins and sharks; the Twilight Zone, where bioluminescent organisms live; the Midnight Zone, a pitch-black, freezing environment; the Abyssal Zone, featuring ocean plains and volcanic sea mounts; and the Hadal Zone, found in deep trenches with extreme pressure and darkness. Despite the ocean’s vastness, humans have explored only 5% of it, leaving much of its mysteries still to be discovered. The ocean remains one of the most intriguing and unexplored frontiers on our planet.\n\nSoftware used: Adobe Illustrator and Adobe After Effects",
+    "thumbnail": "media/motion_OD/thumbnail.png",
+    "video": "https://youtu.be/JiBC_KgqswU",
+    "content": [
+      { "type": "heading", "text": "Storyboards" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_OD/storyboard1.jpg", "media/motion_OD/storyboard2.jpg", "media/motion_OD/storyboard3.jpg"] },
+
+      { "type": "heading", "text": "Assets" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_OD/creatureAsset1.png", "media/motion_OD/creatureAsset2.png", "media/motion_OD/creatureAsset3.png", "media/motion_OD/creatureAsset4.png", "media/motion_OD/waterAsset.jpg", "media/motion_OD/waterAsset1.jpg"] },
+
+      { "type": "heading", "text": "Animation Progression" },
+      { "type": "gallery", "columns": 2, "items": ["https://youtu.be/rm5qpWaVP74", "https://youtu.be/D4P4x6Kwlig"] }
+    ]
+  },
+  {
+    "id": "motion-8",
+    "category": "motion",
+    "title": "Ghost's Special Day",
+    "description": "Whimsical 2D short film about a ghost who invites his friends to a party at his house.",
+    "process": "This short 2D film is a whimsical tale about a ghost who invites his friends to a party at his house, created in the old-film style with silhouette characters. He gets everything ready and waits for them to arrive. However, when they don't show up, he feels sad. The climax occurs when his friends do show up, with presents!\n\nSoftware used: Adobe Illustrator and Adobe After Effects",
+    "thumbnail": "media/motion_GS/thumbnail.png",
+    "video": "https://youtu.be/uZd79qPeU70",
+    "content": [
+      { "type": "heading", "text": "Storyboards" },
+      { "type": "gallery", "columns": 2, "items": ["media/motion_GS/ghost_Storyboard_1.jpg", "media/motion_GS/ghost_Storyboard_2.jpg", "media/motion_GS/ghost_Storyboard_3.jpg", "media/motion_GS/ghost_Storyboard_4.jpg"] },
+
+      { "type": "heading", "text": "Animatic" },
+      { "type": "gallery", "columns": 1, "items": ["https://youtu.be/S6AGXraUsPQ"] }
+    ]
+  },
+  {
+    "id": "spark",
+    "category": "other",
+    "title": "Spark",
+    "description": "Pixel-art video game about Dysthymia | Graduation Project",
+    "process": "Spark is a top-down, pixel art video game that is narrative-driven and centered around Carmen, a high-achieving senior student living with dysthymia, a low-grade, persistent depression. Through a series of choices and short quests that give her coping tools, the player helps her get through an ordinary day, from completing a daunting test to choosing to tell a truth about herself. This game acknowledges the choices that were made with Carmen, even the hard ones, and invites the player to meet her in a story of self-compassion.\n\nThis game tracks two important stats: spark and energy. Spark refers to Carmen's desire to reach for connection and joy. Energy refers to how much she can give to pursue her desires. These two values are interconnected and influence some of the player's decisions throughout the game.\n\nSoftware used: RPG Maker MZ and Adobe Photoshop",
+    "thumbnail": "media/spark/anxietyPuzzle_layout.png",
+    "video": "",
+    "content": [
+      { "type": "heading", "text": "Concept & Planning" },
+      { "type": "text", "text": "Originally, this project was designed to be an HTML5 game created in visual studio code with HTML, CSS, and JavaScript with a Phaser framework, focusing on Apathy as the core theme. This is because apathy is something that I have always struggled with, and something many Gen Z individuals can relate to.\n\nApathy is defined as a lack of motivation, feeling indifferent or emotionally numb to various aspects of life. In today's high pressure, fast paced world, there seems to be a broad apathetic epidemic, particularly among young people. It is my hope that this game will be a reminder that living life with spark, with authenticity, is still possible.\n\nTo accomplish this, I decided to tell the story of Carmen, an over-achieving high school student who is burning out on the inside. In this game, the player would play as Sal, a guardian squishy who will help guide her into making healthier choices." },
+      { "type": "gallery", "columns": 2, "items": ["media/spark/handSketch.png", "media/spark/digitalSketch.png"] },
+
+      { "type": "heading", "text": "Early Iterations" },
+      { "type": "text", "text": "However, that method of development was not feasible due to time constraints and technical limitations. I found that I was relying a lot on Claude to help supplement the code, and I didn't want to do that. Thus, I turned it into a different format: Table-Top Role-Playing Game (TTRPG). I rewrote the rules to fit this new format, and published it as a website, which can be found at: https://keerthanakj2021.github.io/Spark_TTRPG/" },
+      { "type": "gallery", "columns": 2, "items": ["media/spark/sparkPhaser.png", "media/spark/sparkTTRPG.png"] },
+
+      { "type": "heading", "text": "Game Link" },
+      { "type": "text", "text": "When I revisited this project for my graduation, I decided to create a more polished version using RPG Maker MZ. The game can be played at:" },
+      { "type": "text", "text": "https://keerthanakj.itch.io/spark" },
+
+      { "type": "heading", "text": "Gameplay Videos & Screenshots" },
+      { "type": "text", "text": "The videos and screenshots below showcase the gameplay and visual design of the game." },
+      { "type": "gallery", "columns": 2, "items": ["https://youtu.be/DDVb-WGGfjM", "https://youtu.be/WvmXGeF4oks", "https://youtu.be/GjPOL7I-8UE", "https://youtu.be/-HDx7pHKT9g", "media/spark/intro.png", "media/spark/startingScene.png", "media/spark/beforeEnergyChange.png", "media/spark/morningPuzzle.png", "media/spark/afterEnergyChange.png", "media/spark/test.png", "media/spark/anxietyPuzzle.png", "media/spark/crush.png", "media/spark/crushDecision.png", "media/spark/dinner.png", "media/spark/acknowledgementStart.png", "media/spark/acknowledgementEnd.png", "media/spark/endScene.png", "media/spark/endScene2.png"] }
+    ]
+  },
+  {
+    "id": "still-here",
+    "category": "other",
+    "title": "Still Here",
+    "description": "Interactive Installation",
+    "process": "This interactive installation seeks to answer the question: How can 3D scanned natural objects be used in a gesture-based interactive installation to evoke imagination, curiosity, and environmental awareness about threatened biomes in children?\n\nInspired by the Our Planet documentary series, this installation is designed to spark imagination and environmental awareness in children through digitally scanned natural artifacts. The original plan was to use Polycam to 3D scan a collection of natural objects representing six threatened biomes: Frozen Worlds, Jungles, Forests, Grasslands, Fresh Water, and Coastal Seas. However, I wasn't able to find them. Thus, I looked at online resources like sketchfab to get the scans I need. The scanned models were cleaned up and optimized in Blender, then imported directly into TouchDesigner as 3D geometry. Using MediaPipe hand-tracking, people will be able to gesture toward each object, causing it to awaken with light, color, and particle effects, suggesting the life and fragility of the world it represents. The installation frames each object as a fragment of a disappearing biome, using interaction as a metaphor for the human role in protecting or neglecting nature. The final work will be presented as a digital cabinet of curiosities, inviting children and their families to explore, imagine, and connect emotionally with threatened ecosystems.\n\nSoftware used: Blender and TouchDesigner",
+    "thumbnail": "media/stillHere/thumbnail.png",
+    "video": "https://youtu.be/PwoQNwFiYOk",
+    "content": [
+      { "type": "heading", "text": "Project Explanation & Screenshots" },
+      { "type": "text", "text": "The video shown above is a full demo of what the final experience looks like. This interactive experience begins with a menu screen that welcomes you and gives you directions on how to navigate through this project. As you do the gestures, different biomes appear and animate on screen.\n\nI have also recorded videos of myself explaining this project on Loom. They can be accessed here:\nPart 1 - https://www.loom.com/share/86ea74a488094cb7993535d59483dd56\nPart 2 - https://www.loom.com/share/a5251bbc19c245a88e62bcd3ced9340d" },
+      { "type": "gallery", "columns": 2, "items": ["media/stillHere/1.png", "media/stillHere/2.png", "media/stillHere/3.png", "media/stillHere/4.png", "media/stillHere/5.png", "media/stillHere/6.png", "media/stillHere/7.png", "media/stillHere/8.png", "media/stillHere/9.png", "media/stillHere/10.png", "media/stillHere/11.png", "media/stillHere/12.png"] }
+    ]
+  },
+  {
+    "id": "branding",
+    "category": "other",
+    "title": "GCU Honors College Branding",
+    "description": "Branding some of the Honors College's student organizations' learning materials",
+    "process": "During my final year at Grand Canyon University, I was selected to be the president of Leadership in Action (LIA) Fellowship, a student organization that focuses on developing leadership skills and community service. As president, I was tasked with compiling a coherent presentation and workbook design following the theme of \"Lead like a Conductor\" for Student Leadership Training. I used Canva to create the presentation template, workbook and name cards, ensuring that they were visually appealing and easy to use. The goal was to provide students with a comprehensive resource that would help them develop their leadership skills and prepare them for future leadership role in LIA.\n\nSoftware used: Canva",
+    "thumbnail": "media/honorsBranding/presentation/1.png",
+    "video": "",
+    "content": [
+      { "type": "section", "title": "Presentation Template", "open": true, "content": [
+        { "type": "text", "text": "The pictures below show the presentation template created for the Student Leadership Training, which was also used for Leadership In Action (LIA) Fellowship's weekly meetings." },
+        { "type": "gallery", "columns": 3, "items": ["media/honorsBranding/presentation/1.png", "media/honorsBranding/presentation/2.png", "media/honorsBranding/presentation/3.png", "media/honorsBranding/presentation/4.png", "media/honorsBranding/presentation/5.png", "media/honorsBranding/presentation/6.png", "media/honorsBranding/presentation/7.png", "media/honorsBranding/presentation/8.png", "media/honorsBranding/presentation/9.png", "media/honorsBranding/presentation/10.png", "media/honorsBranding/presentation/11.png", "media/honorsBranding/presentation/12.png"] }
+      ] },
+
+      { "type": "section", "title": "Workbook Design", "content": [
+        { "type": "text", "text": "The pictures below show the workbook design created for the Student Leadership Training, with appropriate visuals and layout designed according to the agenda." },
+        { "type": "gallery", "columns": 4, "items": ["media/honorsBranding/workbook/1.png", "media/honorsBranding/workbook/2.png", "media/honorsBranding/workbook/3.png", "media/honorsBranding/workbook/4.png", "media/honorsBranding/workbook/5.png", "media/honorsBranding/workbook/6.png", "media/honorsBranding/workbook/7.png", "media/honorsBranding/workbook/8.png", "media/honorsBranding/workbook/9.png", "media/honorsBranding/workbook/10.png", "media/honorsBranding/workbook/11.png", "media/honorsBranding/workbook/12.png", "media/honorsBranding/workbook/13.png", "media/honorsBranding/workbook/14.png", "media/honorsBranding/workbook/15.png", "media/honorsBranding/workbook/16.png", "media/honorsBranding/workbook/17.png", "media/honorsBranding/workbook/18.png", "media/honorsBranding/workbook/19.png", "media/honorsBranding/workbook/20.png", "media/honorsBranding/workbook/21.png", "media/honorsBranding/workbook/22.png", "media/honorsBranding/workbook/23.png", "media/honorsBranding/workbook/24.png", "media/honorsBranding/workbook/25.png", "media/honorsBranding/workbook/26.png", "media/honorsBranding/workbook/27.png", "media/honorsBranding/workbook/28.png", "media/honorsBranding/workbook/29.png", "media/honorsBranding/workbook/30.png", "media/honorsBranding/workbook/31.png", "media/honorsBranding/workbook/32.png", "media/honorsBranding/workbook/33.png", "media/honorsBranding/workbook/34.png", "media/honorsBranding/workbook/35.png", "media/honorsBranding/workbook/36.png", "media/honorsBranding/workbook/37.png", "media/honorsBranding/workbook/38.png", "media/honorsBranding/workbook/39.png", "media/honorsBranding/workbook/40.png", "media/honorsBranding/workbook/41.png", "media/honorsBranding/workbook/42.png", "media/honorsBranding/workbook/43.png", "media/honorsBranding/workbook/44.png"] }
+      ] },
+
+      { "type": "section", "title": "Name Card Designs", "content": [
+        { "type": "text", "text": "The pictures below show the name card design created for the Honors College's Student Leadership Training. As this training included three different Honors programs, the name cards were designed to reflect the unique identity of each program." },
+        { "type": "gallery", "columns": 3, "items": ["media/honorsBranding/lia.png", "media/honorsBranding/ya.png", "media/honorsBranding/pac.png"] }
+      ] },
+
+      { "type": "section", "title": "PAC Presentation Design - Week 1", "content": [
+        { "type": "text", "text": "PAC, standing for Professional, Academic, and Career Development Program, is a 10-week Honors signature program designed to prepare students for success in all professional endeavors. They meet weekly once for an hour and a half, led by the director of the Honors College, Dr. Marette Hahn. The photos below show the presentation created using my template for week 1 of the PAC program." },
+        { "type": "gallery", "columns": 3, "items": ["media/honorsBranding/pacWeek1/1.png", "media/honorsBranding/pacWeek1/2.png", "media/honorsBranding/pacWeek1/3.png", "media/honorsBranding/pacWeek1/4.png", "media/honorsBranding/pacWeek1/5.png", "media/honorsBranding/pacWeek1/6.png", "media/honorsBranding/pacWeek1/7.png", "media/honorsBranding/pacWeek1/8.png", "media/honorsBranding/pacWeek1/9.png", "media/honorsBranding/pacWeek1/10.png", "media/honorsBranding/pacWeek1/11.png", "media/honorsBranding/pacWeek1/12.png", "media/honorsBranding/pacWeek1/13.png", "media/honorsBranding/pacWeek1/14.png", "media/honorsBranding/pacWeek1/15.png", "media/honorsBranding/pacWeek1/16.png", "media/honorsBranding/pacWeek1/17.png", "media/honorsBranding/pacWeek1/18.png", "media/honorsBranding/pacWeek1/19.png", "media/honorsBranding/pacWeek1/20.png", "media/honorsBranding/pacWeek1/21.png", "media/honorsBranding/pacWeek1/22.png", "media/honorsBranding/pacWeek1/23.png", "media/honorsBranding/pacWeek1/24.png", "media/honorsBranding/pacWeek1/25.png"] }
+      ] },
+
+      { "type": "section", "title": "Other Designs", "content": [
+        { "type": "text", "text": "The pictures below are some of the other designs I created for the Honors College Training Week, which includes a scavenger hunt activity with riddles and answers, assessments & surveys page, and a front cover for PAC workbook binders. The scanvenger hunt activity is meant to be print double sided so that the riddle and the answer go back to back. That makes it easier to hide the answer when folded in half." },
+        { "type": "gallery", "columns": 2, "items": ["media/honorsBranding/riddle1.png", "media/honorsBranding/answer1.png", "media/honorsBranding/pacFrontPage.png", "media/honorsBranding/assessment_survey.png"] }
+      ] }
+    ]
+  },
+  {
+    "id": "essai",
+    "category": "other",
+    "title": "Essai",
+    "description": "Web-app | 30 Day Short Essay Challenge with Optional AI Feedback",
+    "process": "Essai is a web-app that provides a 30-day short essay challenge with optional AI feedback. The app is designed to help users improve their writing skills by providing daily prompts and allowing them to submit their essays for feedback. The AI feedback feature uses natural language processing to analyze the essays and provide constructive feedback on grammar, style, and content. Furthermore, there is an extra practice section, which includes multiple choice questions based on a passage and vocab match. Inspired by the learning and gamified loop of Duolingo, I added a progress tracking feature and other gamified elements like streaks, XP, and badges to positively reinforce user engagement. The goal of the app is to encourage users to write regularly and improve their writing abilities over time.\n\nSoftware used: Visual Studio Code, Claude, Claude API, LanguageTool API, and Cloudflare Worker",
+    "thumbnail": "media/essai/thumbnail.png",
+    "video": "",
+    "heroPhoto": "media/essai/frontPage.png",
+    "content": [
+      { "type": "heading", "text": "Planning" },
+      { "type": "text", "text": "Before getting started, I hand sketched how the pages would look, and mocked up the initial design in Figma. As seen below, I had 6 pages in mind: home, choose genre, challenge, extra practice, and about page. If the user was signed in, they could save their progress and view their writing history, which added another page." },
+      { "type": "gallery", "columns": 1, "items": ["media/essai/mockup.png"] },
+
+      { "type": "heading", "text": "1 Main Change from Mockup" },
+      { "type": "text", "text": "The mockup planned to use a sign-up/sign-in option with the users providing their email and password. However, I decided to move away from this approach due to time constraints. In its place, I used localStorage to save the user's progress locally on their browser and device, which allowed me to not use third-party authentication platforms to store and manage user data." },
+      { "type": "gallery", "columns": 1, "items": ["media/essai/profileBenefits.png"] },
+
+      { "type": "heading", "text": "Optional AI Feedback" },
+      { "type": "text", "text": "The optional AI feedback feature sends the prompt and submitted essay to the Claude API for analysis and returns constructive feedback, which includes one strength and three areas of improvements. Once the AI credits are used up, the AI feedback feature will be disabled, as shown below." },
+      { "type": "gallery", "columns": 2, "items": ["media/essai/argumentativeEssay_day1_aiWorking.png", "media/essai/argumentativeEssay_day1_aiDisabled.png"] },
+      { "type": "gallery", "columns": 1, "items": ["media/essai/aiFeedbackExample.png"] },
+
+      { "type": "heading", "text": "Non-AI Feedback" },
+      { "type": "text", "text": "The non-AI feedback feature provides heuristic-based feedback on the submitted essays, focusing on aspects like claim-evidence-reasoning, word-length, sentence types, passive-phrases, adverbs, and grammar via LanguageTool's API." },
+      { "type": "gallery", "columns": 1, "items": ["media/essai/nonAIFeedback_C-E-R.png"] },
+      { "type": "gallery", "columns": 2, "items": ["media/essai/nonAIFeedback_WS.png", "media/essai/nonAIFeedback_SC_TT.png"] },
+
+      { "type": "heading", "text": "Link to Website" },
+      { "type": "text", "text": "You can view the live website at: https://keerthanakj2021.github.io/Essai/" }
+    ]
+  }
+]
