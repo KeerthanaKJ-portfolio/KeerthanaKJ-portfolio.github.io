@@ -48,7 +48,7 @@
     "title": "Chip-E Animations, Future Fab Heroes' Mascot",
     "description": "Chip-E is Future Fab Heroes' mascot and companion robot, designed to assist players in their semiconductor manufacturing learning journey.",
     "process": "Chip-E is the mascot and companion robot for the Future Fab Heroes project, an educational game about semiconductor manufacturing processes. I was tasked with creating expressive animations for Chip-E, focusing on conveying personality and emotion.The video above shows the animations implemented in the Main Menu page.\n\nSoftware used: Blender",
-    "thumbnail": "media/3d_Chipe/thumbnail.png",
+    "thumbnail": "media/3d_chipe/thumbnail.png",
     "video": "https://youtu.be/IplUcdKWwKw"
   },
   {
@@ -226,7 +226,7 @@
     "title": "Libby Ad",
     "description": "2D Ad about Libby, an online library app that allows users to borrow eBooks and audiobooks for free.",
     "process": "This charming 2D ad highlights one of the best and free platform that houses ebooks and audiobooks for people around the world, Libby. Libby is connected to the public libraries, so an account is required to use this service. However, this account is also free to create, allowing people to borrow e-books and audiobooks from libraries for their enjoyment. As a Libby user myself, it was a joy to promote this service.\n\nSoftware used: Adobe Photoshop and Adobe After Effects",
-    "thumbnail": "media/motion_L/LibbyCard.png",
+    "thumbnail": "media/motion_L/libbyCard.png",
     "video": "https://youtu.be/u4XmRKM_d60",
     "content": [
       { "type": "heading", "text": "Storyboards" },
