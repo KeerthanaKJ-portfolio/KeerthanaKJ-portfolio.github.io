@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // ---------- DEMO REELS (index.html) ----------
-// Each .reel-button has a data-video link. Clicking it plays that reel in the
+// Each .reel-button has a data-video link. Clicking it loads that reel in the
 // #video-container and highlights the button. The first reel is shown on load (without playing).
 function setupReels() {
     const buttons = document.querySelectorAll(".reel-button");
@@ -60,7 +60,7 @@ function setupReels() {
 
     buttons.forEach(button => {
         button.addEventListener("click", () => {
-            if (button.getAttribute("aria-pressed") !== "true") showReel(button, true);
+            if (button.getAttribute("aria-pressed") !== "true") showReel(button, false);   // change false to true to make reels start playing on their own
         });
     });
 
@@ -167,9 +167,17 @@ function addTextWithLinks(element, text) {
 }
 
 function showGrid(grid, projects) {
-    projects
-        .filter(project => project.category === grid.dataset.category)
-        .forEach(project => {
+    // A grid with data-featured="id1,id2,..." (home page) shows exactly those projects, in that order.
+    // Any other grid shows every project in its data-category.
+    const featured = grid.dataset.featured;
+    const list = featured
+        ? featured.split(",").map(id => projects.find(project => project.id === id.trim())).filter(Boolean)
+        : projects.filter(project => project.category === grid.dataset.category);
+
+    // Tell the CSS how many cards there are, so the row always fills the width (3 cards, 4 cards, ...)
+    if (featured) grid.style.setProperty("--count", list.length);
+
+    list.forEach(project => {
             const card = document.createElement("a");
             card.className = "project-card";
             card.href = "project.html?id=" + encodeURIComponent(project.id);
